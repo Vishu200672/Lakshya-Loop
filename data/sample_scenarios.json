@@ -1,0 +1,19 @@
+{
+  "baseline_profile": {
+    "goal_id": "G-101",
+    "goal_name": "Executive Certification / Relocation Corpus",
+    "current_cost_inr": 120000,
+    "horizon_months": 24,
+    "current_savings_inr": 40000,
+    "monthly_contribution_inr": 3500,
+    "essential_monthly_expenses_inr": 15000,
+    "reserve_balance_inr": 95000,
+    "minimum_reserve_to_retain_inr": 75000,
+    "coverage_months_target": 6.0,
+    "income_stability": "fixed_salaried",
+    "risk_comfort": "moderate",
+    "liquidity_priority": "strict_deadline",
+    "assumed_inflation_rate": 0.05,
+    "illustrative_return_rate": 0.066
+  }
+}
